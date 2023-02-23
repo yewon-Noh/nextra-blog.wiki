@@ -1,0 +1,2 @@
+- JPA N+1 문제
+  - https://programmer93.tistory.com/83
